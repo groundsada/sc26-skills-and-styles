@@ -1,0 +1,11 @@
+session.cookie
+*.cookie
+people.json
+lf/
+lfa/
+ask_*/
+red/
+renders/
+node_modules/
+__pycache__/
+.DS_Store
